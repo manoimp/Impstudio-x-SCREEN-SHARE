@@ -1,0 +1,25 @@
+# Uma tag v1.2.3 publica o instalador que está em "baixar".
+name: Publicar
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Impstudio × SCREEN SHARE ${{ github.ref_name }}
+          files: baixar/Impstudio x SCREEN SHARE.exe
+          fail_on_unmatched_files: true
+          body: |
+            **Versão de teste.** Windows 10 ou 11, 64 bits.
+
+            Baixe o **Impstudio x SCREEN SHARE.exe** (o GitHub mostra pontos no lugar dos espaços), abra e clique em **Instalar**. No aviso azul: **Mais informações → Executar assim mesmo**.
+
+            **Uso comercial não autorizado, email de parcerias: contatomanoimp@gmail.com**
+
+            _Desenvolvido pelo Impstudio através de codificação de IA._
