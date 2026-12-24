@@ -18,6 +18,7 @@ Compartilhe a tela do PC com os amigos: vejam vídeos juntos, joguem juntos, ass
 - **Até 10 pessoas** por sala, só com o seu convite.
 - **Só a tela e o som do PC.** Sem webcam e sem microfone.
 - **Som do seu jeito:** quem compartilha liga ou desliga o som do PC, e quem assiste ajusta o volume ou silencia só para si.
+- **Assistir Junto:** o mesmo vídeo do YouTube para todos, no mesmo ponto. Para Netflix, Prime e outros, cada um abre na própria conta, e a sala conta 3, 2, 1 e mostra o tempo certo.
 - **Direto entre os PCs:** a imagem e o som não passam por um servidor nosso.
 - **De graça**, sem limite de horas.
 
@@ -38,7 +39,7 @@ Para trocar o link, clique em **Trocar convite**: todos saem, e o convite antigo
 
 - **Internet:** quem compartilha envia uma cópia para cada pessoa. A qualidade se ajusta sozinha: até 60 quadros com 2 pessoas assistindo, e 30 com mais gente. Você também escolhe **480p**, **720p** ou **1080p**: se travar, diminua.
 - **Compartilhe a janela, e não a tela inteira**, se vocês estiverem numa chamada. Com a tela inteira, o som do PC leva junto a voz dos amigos.
-- **Netflix, Prime Video e parecidos** costumam aparecer com a tela preta. É uma proteção deles.
+- **Netflix, Prime Video e parecidos** costumam aparecer com a tela preta ao compartilhar. É uma proteção deles: use o **Assistir Junto**.
 - Algumas redes, como as de empresa e de celular, podem bloquear a ligação direta.
 - Precisa de Windows 10 ou 11 (64 bits). No navegador, use o Chrome ou o Edge para compartilhar.
 
