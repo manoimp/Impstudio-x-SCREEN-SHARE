@@ -28,7 +28,7 @@ Compartilhe a tela do PC com os amigos: vejam vídeos juntos, joguem juntos, ass
 1. Baixe o **Impstudio x SCREEN SHARE.exe** em [Releases](../../releases/latest), abra e clique em **Instalar**. Se aparecer um aviso azul, clique em **Mais informações → Executar assim mesmo**: o programa ainda não tem assinatura digital.
 2. Entre com o **Discord**.
 3. Clique em **Copiar convite** e mande para os amigos. Eles podem abrir no navegador, sem instalar, ou colar em **Entrar com convite** no aplicativo.
-4. Clique em **Compartilhar tela**, escolha a tela ou a janela e **ligue a opção de compartilhar o áudio**.
+4. Clique em **Compartilhar tela**, escolha **Monitor** ou **Janela** e **ligue a opção de compartilhar o áudio**.
 
 ![Quem compartilha pode parar ou desligar o som quando quiser](docs/compartilhando.png)
 
@@ -36,7 +36,7 @@ Para trocar o link, clique em **Trocar convite**: todos saem, e o convite antigo
 
 ## Bom saber
 
-- **Internet:** quem compartilha envia uma cópia para cada pessoa. A qualidade se ajusta sozinha: até 1080p a 60 quadros com 3 pessoas assistindo, e 30 quadros com mais gente.
+- **Internet:** quem compartilha envia uma cópia para cada pessoa. A qualidade se ajusta sozinha: até 60 quadros com 2 pessoas assistindo, e 30 com mais gente. Você também escolhe **480p**, **720p** ou **1080p**: se travar, diminua.
 - **Compartilhe a janela, e não a tela inteira**, se vocês estiverem numa chamada. Com a tela inteira, o som do PC leva junto a voz dos amigos.
 - **Netflix, Prime Video e parecidos** costumam aparecer com a tela preta. É uma proteção deles.
 - Algumas redes, como as de empresa e de celular, podem bloquear a ligação direta.
