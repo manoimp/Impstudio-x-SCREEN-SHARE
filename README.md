@@ -38,7 +38,7 @@ Para trocar o link, clique em **Trocar convite**: todos saem, e o convite antigo
 ## Bom saber
 
 - **Internet:** quem compartilha envia uma cópia para cada pessoa. A qualidade se ajusta sozinha: até 60 quadros com 2 pessoas assistindo, e 30 com mais gente. Você também escolhe **480p**, **720p** ou **1080p**: se travar, diminua.
-- **O som do Discord fica de fora** quando você compartilha o Monitor pelo **aplicativo do Windows** (versão 1.1.0 ou mais nova). No navegador, o Monitor leva junto a voz dos amigos: prefira **Janela**. O Discord aberto numa aba do navegador não dá para separar.
+- **O som do Discord fica de fora** quando você compartilha o Monitor pelo **aplicativo do Windows**. O botão **Som do Discord** liga e desliga só ele. No navegador não dá para separar: no Monitor, o som do PC começa desligado. O Discord aberto numa aba do navegador também não dá para separar.
 - **Netflix, Prime Video e parecidos** costumam aparecer com a tela preta ao compartilhar. É uma proteção deles: use o **Assistir Junto**.
 - Algumas redes, como as de empresa e de celular, podem bloquear a ligação direta.
 - Precisa de Windows 10 ou 11 (64 bits). No navegador, use o Chrome ou o Edge para compartilhar.
